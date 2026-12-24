@@ -17,8 +17,9 @@ P20 IIC bus
 S01 servo1 GVS header pin
 S02 servo2 GVS header pin
 
-P?? HC-SR04 sonar/ultrasonic sensor GVS pin Trigger
-P?? HC-SR04 sonar/ultrasonic sensor GVS pin Echo
+P08 sonar sensor SSVG pin Trigger
+P12 sonar sensor SSVG pin Echo
+Note: SONAR sensor that comes with cutebot has a different 4-pin arrangement compared to the common HC-SR04 Ultrasonic sensor.
 
 P?? headlights RGB LEDs (2x)
 
